@@ -1,0 +1,100 @@
+{
+ "slug": "best-two-player-fighting-game-20261129-1200",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 2,
+ "total_tokens": 9896,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both showcase complete functional rounds with health bars and victory screens."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A captures clearer projectile spacing and combat interactions."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A displays slightly stronger visual feedback during attack impacts."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both share identical original character silhouettes and stage artwork."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Outlines reveal matching modular source code organization."
+       }
+      ],
+      "reason": "Entry A demonstrates slightly better combat depth and move interaction in its captured screenshots.",
+      "tokens": 4927
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 1,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries feature a fully playable two-player fighting game with complete matches, HUDs, and win screens."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B shows clearer spacing and jump-over counterplay against grounded projectiles in its screenshots."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both entries display crisp hit sparks, block bubbles, and combo hit counters."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries share identical, highly original visual styles and character silhouettes."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B has an expanded move and shot codebase with clear modular structure."
+       }
+      ],
+      "reason": "Entry B edges ahead on gameplay depth (Criterion 2), demonstrating clearer projectile counterplay and jump timing in screenshots alongside expanded move handling.",
+      "tokens": 4969
+     }
+    ],
+    "avg_margin": 1.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 9896
+   }
+  ]
+ ]
+}
